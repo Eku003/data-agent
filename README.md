@@ -48,10 +48,10 @@ data-agent/
 ├── test_report.py            # Report testing
 │
 ├── city_day.csv              # Air quality dataset
-├── air_quality.db            # Generated SQLite database
+├── air_quality.db            # Locally generated database
 ├── evaluation_results.json   # Saved evaluation results
 │
-├── .env                      # API key (not committed)
+├── .env                      # Local only: API key
 ├── .gitignore
 ├── pyproject.toml
 ├── uv.lock
