@@ -74,7 +74,7 @@ The dataset also includes AQI categories such as Good, Satisfactory, Moderate, P
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Eku003/data-agent.git
 cd data-agent
 ```
 
