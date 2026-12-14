@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "question": "How many records are present in the dataset?",
+        "answer": "There are **29,531** records present in the dataset."
+    },
+    {
+        "id": 2,
+        "question": "How many unique cities are present?",
+        "answer": "There are **26** unique cities present in the database."
+    },
+    {
+        "id": 3,
+        "question": "What is the highest AQI recorded?",
+        "answer": "The highest AQI recorded in the dataset is **2049.0**, which was observed in **Ahmedabad** on **February 19, 2018** (categorized as **Severe**)."
+    },
+    {
+        "id": 4,
+        "question": "What is the overall average AQI?",
+        "answer": "The overall average AQI across all cities and dates in the database is approximately **166.46**."
+    },
+    {
+        "id": 5,
+        "question": "How many records belong to Delhi?",
+        "answer": "There are **2,009** records belonging to Delhi in the database."
+    },
+    {
+        "id": 6,
+        "question": "What is the average AQI of Delhi?",
+        "answer": "The average AQI of Delhi is approximately **259.49**."
+    },
+    {
+        "id": 7,
+        "question": "What is the highest AQI recorded in Ahmedabad?",
+        "answer": "The highest AQI recorded in Ahmedabad is **2049.0**, which was recorded on **February 19, 2018**."
+    },
+    {
+        "id": 8,
+        "question": "How many records have AQI greater than 300?",
+        "answer": "There are **3,675** records in the database with an AQI greater than 300."
+    },
+    {
+        "id": 9,
+        "question": "What are the five cities with the highest average AQI?",
+        "answer": "The five cities with the highest average AQI are:\n\n1. **Ahmedabad**: 452.12\n2. **Delhi**: 259.49\n3. **Patna**: 240.78\n4. **Gurugram**: 225.12\n5. **Lucknow**: 217.97\n\nA bar chart visualizing these results has been saved as **chart.png**."
+    },
+    {
+        "id": 10,
+        "question": "What are the five cities with the lowest average AQI?",
+        "answer": "The five cities with the lowest average AQI are:\n\n1. **Aizawl**: 34.77\n2. **Shillong**: 53.80\n3. **Coimbatore**: 73.02\n4. **Thiruvananthapuram**: 75.88\n5. **Ernakulam**: 92.36\n\nA bar chart visualizing these cities and their average AQI has been saved as `chart.png`."
+    },
+    {
+        "id": 11,
+        "question": "Which city has the highest average PM2.5?",
+        "answer": "The city with the highest average PM2.5 level is **Patna**, with an average PM2.5 concentration of approximately **123.50**."
+    },
+    {
+        "id": 12,
+        "question": "What is the average AQI for each city?",
+        "answer": "Here is the average Air Quality Index (AQI) for each city, ordered from highest to lowest AQI:\n\n| City | Average AQI |\n| :--- | :--- |\n| **Ahmedabad** | 452.12 |\n| **Delhi** | 259.49 |\n| **Patna** | 240.78 |\n| **Gurugram** | 225.12 |\n| **Lucknow** | 217.97 |\n| **Talcher** | 172.89 |\n| **Jorapokhar** | 159.25 |\n| **Brajrajnagar** | 150.28 |\n| **Kolkata** | 140.57 |\n| **Guwahati** | 140.11 |\n| **Jaipur** | 133.68 |\n| **Bhopal** | 132.83 |\n| **Amritsar** | 119.92 |\n| **Visakhapatnam** | 117.27 |\n| **Chennai** | 114.50 |\n| **Hyderabad** | 109.21 |\n| **Mumbai** | 105.35 |\n| **Kochi** | 104.28 |\n| **Chandigarh** | 96.50 |\n| **Amaravati** | 95.30 |\n| **Bengaluru** | 94.32 |\n| **Ernakulam** | 92.36 |\n| **Thiruvananthapuram** | 75.88 |\n| **Coimbatore** | 73.02 |\n| **Shillong** | 53.80 |\n| **Aizawl** | 34.77 |"
+    },
+    {
+        "id": 13,
+        "question": "How many missing AQI values are present?",
+        "answer": "There are **4,681** missing AQI values present in the database."
+    },
+    {
+        "id": 14,
+        "question": "How many missing PM2.5 values are present?",
+        "answer": "There are **4,598** missing PM2.5 values in the dataset."
+    },
+    {
+        "id": 15,
+        "question": "Which columns contain missing values?",
+        "answer": "To determine which columns contain missing values, we checked every column in the `city_day` table for `NULL` entries. \n\nHere are the columns that contain missing values, along with the count of missing rows for each:\n\n1. **Xylene**: 18,109 missing values\n2. **PM10**: 11,140 missing values\n3. **NH3**: 10,328 missing values\n4. **Toluene**: 8,041 missing values\n5. **Benzene**: 5,623 missing values\n6. **AQI**: 4,681 missing values\n7. **AQI_Bucket**: 4,681 missing values\n8. **PM2.5**: 4,598 missing values\n9. **NOx**: 4,185 missing values\n10. **O3**: 4,022 missing values\n11. **SO2**: 3,854 missing values\n12. **NO2**: 3,585 missing values\n13. **NO**: 3,582 missing values\n14. **CO**: 2,059 missing values\n\nThe columns **City** and **Date** have **0** missing values."
+    },
+    {
+        "id": 16,
+        "question": "Does the dataset contain temperature measurements?",
+        "answer": "No, the dataset does not contain temperature measurements. \n\nThe columns available in the `city_day` table are:\n- `City`\n- `Date`\n- `PM2.5`\n- `PM10`\n- `NO`\n- `NO2`\n- `NOx`\n- `NH3`\n- `CO`\n- `SO2`\n- `O3`\n- `Benzene`\n- `Toluene`\n- `Xylene`\n- `AQI`\n- `AQI_Bucket`\n\nThe dataset focuses strictly on air pollutants and Air Quality Index (AQI) values, without any meteorological data such as temperature."
+    },
+    {
+        "id": 17,
+        "question": "Which city has the highest average AQI and what is its value?",
+        "answer": "The city with the highest average AQI is **Ahmedabad**, with an average AQI value of approximately **452.12**."
+    },
+    {
+        "id": 18,
+        "question": "Compare the average AQI of Delhi and Mumbai.",
+        "answer": "The average Air Quality Index (AQI) for Delhi and Mumbai has been calculated based on the available database records:\n\n- **Delhi:** 259.49\n- **Mumbai:** 105.35\n\nDelhi's average AQI is significantly higher than Mumbai's, indicating a higher level of air pollution.\n\nA bar chart comparing the average AQI of both cities has been generated and saved as **chart.png**."
+    },
+    {
+        "id": 19,
+        "question": "Which city has the most recorded observations?",
+        "answer":  "There is a tie for the cities with the most recorded observations. Ahmedabad, Bengaluru, Chennai, Delhi, Lucknow, and Mumbai each have 2,009 recorded observations."
+    },
+    {
+        "id": 20,
+        "question": "What is the average AQI for each AQI_Bucket category?",
+        "answer": "Here is the average AQI for each AQI_Bucket category based on the database:\n\n- **Good**: 40.27\n- **Satisfactory**: 76.77\n- **Moderate**: 136.67\n- **Poor**: 245.66\n- **Very Poor**: 343.00\n- **Severe**: 567.89\n\nI have also generated a bar chart illustrating these results, which has been saved as **chart.png**, and a detailed report saved as **aqi_bucket_report.md**."
+    }
+]

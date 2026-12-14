@@ -1,0 +1,28 @@
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environment and secrets
+.venv/
+.env
+
+# Logs
+*.log
+
+# Generated database
+air_quality.db
+
+# Generated charts
+chart.png
+bar_chart.png
+line_chart.png
+
+# Generated reports
+report.md
+aqi_bucket_report.md
+top_5_cities_aqi_analysis.md
