@@ -181,3 +181,5 @@ uv run python evaluate_answers.py
 ## Author
 
 Developed as a hands-on project to explore LLM-powered agents, function calling, SQL-based data analysis, and automated evaluation.
+
+**Note:** Files marked as locally generated or local-only are not included in the GitHub repository. The SQLite database is created from `city_day.csv` using `setup_db.py`. The `.env` file stores the Gemini API key and must never be committed to version control.
